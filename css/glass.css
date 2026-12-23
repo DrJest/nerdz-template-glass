@@ -47,6 +47,7 @@
     --code-dec: #be185d;
     --news: #945600;
     --quote-bg: rgb(118 118 128 / 8%);
+    --code-bg: #fbfbfd;
     --shadow: 0 1px 2px rgb(0 0 0 / 4%), 0 8px 24px rgb(0 0 0 / 5%);
 
     /* the glass */
@@ -101,6 +102,7 @@ html[data-theme="dark"] {
     --code-dec: #f472b6;
     --news: #ffd60a;
     --quote-bg: rgb(118 118 128 / 16%);
+    --code-bg: var(--surface-2);
     --shadow: none;
     --glass: rgb(44 44 48 / 52%);
     --glass-solid: #232326;
@@ -139,6 +141,7 @@ html[data-theme="dark"] {
         --code-dec: #f472b6;
         --news: #ffd60a;
         --quote-bg: rgb(118 118 128 / 16%);
+        --code-bg: var(--surface-2);
         --shadow: none;
         --glass: rgb(44 44 48 / 52%);
         --glass-solid: #232326;
@@ -1375,10 +1378,11 @@ blockquote.quote > :last-child { margin-bottom: 0; }
     margin: calc(8px * var(--sp)) 0;
 }
 
+/* code: on a background of its own, so that the colours of the syntax keep their contrast */
 .nerdz-code-wrapper {
     display: block;
     margin: calc(8px * var(--sp)) 0;
-    background: var(--surface-2) !important;
+    background: var(--code-bg) !important;
     color: var(--text) !important;
     border: 1px solid var(--border);
     border-radius: var(--radius-sm);

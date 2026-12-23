@@ -33,7 +33,10 @@ function chromeFlags() {
     const flags = [
         `--host-resolver-rules=MAP *.local.nerdz.eu 127.0.0.1:${TLS_PORT}`,
         `--ignore-certificate-errors-spki-list=${spki()}`,
-        "--no-first-run"
+        "--no-first-run",
+        // the light appearance, whatever the system says: the automatic appearance (the default)
+        // follows it, and a Mac in dark mode would check a different page than the CI
+        "--blink-settings=preferredColorScheme=1"
     ];
     if (process.env.CI) {
         // GitHub's Ubuntu runners block the user namespaces Chrome's sandbox needs
