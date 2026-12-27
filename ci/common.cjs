@@ -88,7 +88,9 @@ const PAGES = {
         "/userslist.php?show=online&sort=active",
         "/projectslist.php",
         "/stats.php",
-        "/rank.php"
+        "/rank.php",
+        // the last: its check writes a post
+        "/issue:"
     ]
 };
 
