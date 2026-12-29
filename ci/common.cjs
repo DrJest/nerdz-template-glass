@@ -57,6 +57,7 @@ const PAGES = {
         "/faq.php",
         "/terms.php",
         "/stats.php",
+        "/applications.php",
         "/rank.php",
         "/formatting.php",
         "/tester.",
@@ -77,6 +78,7 @@ const PAGES = {
         "/preferences.php",
         "/application.php",
         "/oauth2/authorize.php",
+        "/oauth2/authorize.php?client_id=3&response_type=code&scope=profile:read&redirect_uri=https%3A%2F%2Fexample.com%2Fcb3",
         "/bookmarks.php",
         "/bookmarks.php?project=1",
         "/tester.media",
@@ -88,6 +90,7 @@ const PAGES = {
         "/userslist.php?show=online&sort=active",
         "/projectslist.php",
         "/stats.php",
+        "/applications.php",
         "/rank.php",
         // the last: its check writes a post
         "/issue:"
